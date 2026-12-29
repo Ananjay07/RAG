@@ -166,10 +166,10 @@ rag-project/
 
 ## 👨‍💻 Author
 
-**Hisham Hidayathulla**
+**Ananjay Pampalli**
 
-* GitHub: https://github.com/hishaaaam
-* LinkedIn: https://www.linkedin.com/in/hisham-hidaya/
+* GitHub: https://github.com/Ananjay07
+* LinkedIn: https://www.linkedin.com/in/ananjay-pampalli/
 
 ---
 
